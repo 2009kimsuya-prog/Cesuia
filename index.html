@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расчёт доставки</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Расчёт доставки</h1>
+    <form method="post" action="/">
+      <label>Вес, кг <input name="weight"></label>
+      <label>Расстояние, км <input name="distance"></label>
+      <label>Тариф
+        <select name="tariff">
+          <option value="standard">Стандарт</option>
+          <option value="express">Экспресс</option>
+          <option value="night">Ночной</option>
+          <option value="pickup">Самовывоз</option>
+        </select>
+      </label>
+      <label>Промокод <input name="promo"></label>
+      <button>Рассчитать</button>
+    </form>
+    <p id="result">{result}</p>
+  </main>
+</body>
+</html>
